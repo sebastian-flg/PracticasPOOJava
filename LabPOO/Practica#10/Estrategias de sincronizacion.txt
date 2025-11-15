@@ -1,0 +1,22 @@
+BancoConcurrenteSF – Estrategias de sincronizacion
+
+a) synchronized
+Metodos criticos (depositar y retirar) estan sincronizados para que solo un hilo acceda al saldo a la vez.
+Evita race conditions.
+
+b) wait() y notifyAll()
+wait() hace que un hilo espere cuando no hay saldo suficiente.
+notifyAll() despierta a todos los hilos esperando, permitiendo continuar con la operacipn.
+
+c) Evitación de deadlocks
+Solo se adquiere un lock a la vez (el de la cuenta).
+Locks se liberan rapidamente despues de cada operacion.
+No se bloquean multiples recursos simultaneamente.
+
+d) Pool de hilos (ThreadPoolFlores)
+Evita crear demasiados hilos, optimizando CPU y memoria.
+Tareas se ejecutan en el primer hilo disponible, manteniendo control sobre concurrencia.
+
+e) Productor-consumidor (BufferBanco)
+Buffer limitado con synchronized, wait() y notifyAll().
+Garantiza que no se pierdan ni sobreescriban datos cuando multiples hilos producen o consumen.

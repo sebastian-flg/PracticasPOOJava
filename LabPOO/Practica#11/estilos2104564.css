@@ -1,0 +1,44 @@
+
+.root {
+    -fx-background-color: #f4f4f4;
+    -fx-font-family: "Arial";
+}
+
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #3498db;
+    -fx-border-width: 2;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #3498db;
+}
+
+.table-view .column-header, .table-view .cell {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* Campos de texto */
+.text-field {
+    -fx-border-color: #3498db;
+    -fx-border-width: 1.5;
+    -fx-padding: 4;
+}
+
+.text-field:focused {
+    -fx-border-color: #2980b9;
+}
